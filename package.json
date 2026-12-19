@@ -1,0 +1,20 @@
+{
+  "name": "rigid-tile-uplift-calculator",
+  "private": true,
+  "type": "module",
+  "description": "Test manifest for the rigid tile uplift calculator. The component is not runnable standalone; see README.md.",
+  "scripts": {
+    "test": "node --test tests/tile-uplift-calculator.test.mjs tests/rigid-tile-calculator.ui.test.mjs",
+    "test:lib": "node --test tests/tile-uplift-calculator.test.mjs",
+    "test:ui": "node --test tests/rigid-tile-calculator.ui.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2",
+    "jsdom": "25.0.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
